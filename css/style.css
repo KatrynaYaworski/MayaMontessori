@@ -888,3 +888,17 @@ a:hover .classes-item h6 {
     .carousel-tagline { padding: 32px .75rem 10px; }
     .carousel-tagline p { font-size: 13px; }
 }
+
+/* Google review cards */
+.review-stars { color: #F4B400; font-size: 1.25rem; letter-spacing: 2px; }
+.review-text { font-size: 1.05rem; }
+.review-avatar { width: 70px; height: 70px; border-radius: 50%; color: #FFFFFF; font-size: 2rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.review-source { font-size: .9rem; color: #6c757d; }
+
+/* Equal-height review cards with "Read more" */
+.testimonial-carousel .owl-stage { display: flex; }
+.testimonial-carousel .owl-item { display: flex; }
+.testimonial-carousel .testimonial-item { display: flex; flex-direction: column; width: 100%; }
+.testimonial-carousel .review-body { flex-grow: 1; margin-bottom: 1.5rem; }
+.review-text.clamped { display: -webkit-box; -webkit-line-clamp: 8; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: .25rem; }
+.review-more { background: none; border: 0; padding: 0; color: #D46B2C; font-weight: 600; cursor: pointer; }

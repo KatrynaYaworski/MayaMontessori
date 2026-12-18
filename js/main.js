@@ -116,3 +116,22 @@
     
 })(jQuery);
 
+
+// Review cards: show "Read more" only when the text is cut off
+$(function () {
+    function setupReviews() {
+        $(".review-text.clamped").each(function () {
+            var btn = $(this).siblings(".review-more");
+            btn.toggle(this.scrollHeight > this.clientHeight + 2);
+        });
+    }
+    $(document).on("click", ".review-more", function () {
+        var p = $(this).siblings(".review-text");
+        var open = p.hasClass("clamped");
+        p.toggleClass("clamped", !open);
+        $(this).text(open ? "Show less" : "Read more");
+        $(".testimonial-carousel").trigger("refresh.owl.carousel");
+    });
+    $(window).on("load resize", setupReviews);
+    setTimeout(setupReviews, 500);
+});
